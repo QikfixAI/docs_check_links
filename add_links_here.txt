@@ -1,0 +1,19 @@
+# Pages to check, one URL per line.
+#
+# Lines starting with # are ignored, as are blank lines. Anything else is
+# treated as a page to fetch and check every link on.
+#
+# Run with:
+#   ./docs_check_links.sh --urls --real-chrome --verify-blocked
+#
+# Each page gets its own results directory named after its URL, e.g.
+#   results/red_hat_openshift_ai_self-managed_3.5_release_notes/
+# Override the parent directory with --report DIR.
+#
+# Note: a '#' only starts a comment at the beginning of a line, so URLs
+# containing a #fragment are fine.
+
+https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/release_notes/index
+https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/assess_and_plan_for_migration_from_openshift_ai_2.25.10_and_later_to_3.5/index
+
+# Add more below.
